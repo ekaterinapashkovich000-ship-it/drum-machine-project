@@ -1,0 +1,33 @@
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  
+  gap: 15px; 
+  padding: 20px;
+  border: 5px solid orange;
+}
+.drum-pad{
+  border: dashed 2px orange;
+  text-align: center;
+  background-color: yellow;
+}
+.highlight{
+  background-color: pink;
+  font-weight: bold;
+}
+#volume-slider {
+  width: 50px;
+  cursor: pointer;
+  accent-color: orange; /* Цвет самого ползунка */
+  margin: 5px 0;
+}
+.volume-control{
+margin-left: auto;
+ padding-right: 20px;
+}
+#drum-machine{
+  display: grid;
+}
+#play{
+  display: grid;
+}
